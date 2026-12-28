@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data: blob:; frame-src blob:; connect-src 'self'; base-uri 'none'; form-action 'none'"><title>Родословная · Семейный архив</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./online.css">
+<script defer src="./topo.js"></script><script defer src="./tree.js"></script><script defer src="./double-fan.js"></script><script defer src="./generations.js"></script><script defer src="./pages.js"></script>
+</head>
+<body>
+<section id="gate">
+<div class="entry">
+<div id="emblem" aria-hidden="true"></div>
+<div class="kicker">Семейный архив</div>
+<h1>Родословная</h1>
+<p id="welcome">Для входа откройте полную ссылку, которую вам прислали родные.</p>
+<form id="signin" hidden>
+<label for="identity">Фамилия, имя и отчество</label>
+<input id="identity" name="identity" autocomplete="name" maxlength="110" required placeholder="Как в семейном архиве">
+<button type="submit">Открыть моё древо <span>→</span></button>
+</form>
+<p id="entry-error" role="alert"></p>
+<div class="endmark">Доступ по ссылке</div>
+</div></section>
+<main id="stage"></main><header></header><footer></footer>
+<aside id="panel" hidden></aside><section id="viewer" hidden></section>
+<dialog id="dialog"></dialog><div id="pop" hidden></div><div role="status" id="toast"></div>
+</body></html>
