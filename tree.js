@@ -2161,6 +2161,7 @@ function handle(el) {
       break;
     case "file": familyMenu(el); break;
     case "access": showAccess(); break;
+    case "review": if(owner)reviewFamilyFile(); break;
     case "changes": showChanges(); break;
     case "signout": signOut(); break;
     case "stop": stopSite(); break;
